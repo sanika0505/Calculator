@@ -1,0 +1,35 @@
+.calculator {
+  width: 250px;
+  border: 2px solid black;
+  margin: 50px 550px 50px 550px;
+  padding: 10px;
+  background-color: rgb(162, 187, 207)
+}
+
+.display {
+  width: 83%;
+  height: 60px;
+  margin-top: 15px;
+  margin: 10px;
+  font-size: 15px;
+  background-color: rgba(174, 163, 163, 0.527);
+  justify-items: end;
+  padding: 10px;
+  border: 2px solid black;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  margin: 15px;
+  gap: 10px;
+}
+
+button {
+  width: 50px;
+  height: 50px;
+}
+
+.special-btn {
+  color: red;
+}
